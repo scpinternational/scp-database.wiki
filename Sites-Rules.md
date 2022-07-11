@@ -33,7 +33,7 @@ This page lists all major SCP wiki rules, and how warnings and bans work. Follow
 Borrowing narrative or character content from other works is generally fine, so long as there is not a blatant or malicious attempt to deceive the reader into believing that the work is your own. For example, consider the numerous adaptations of Sherlock Holmes: Elementary, Sherlock, The Great Mouse Detective, etc. Your works should be original in style and technique. Contact staff if you're not certain if something is plagiarism.
 * Using images: Images included in your article must follow the rules of our [Image Use Policy](https://scp-wiki.wikidot.com/image-use-policy). You must include the source of your images on the discussion page, and this source must comply with our site policy and license. If you have any questions, contact [the Licensing Team](http://05command.wikidot.com/license-experts-main).
 
-##Collaborative Posting:
+## Collaborative Posting:
 * All posted works must be written by the user that posts the work unless specifically noted as being a collaboration between one or more site users that are current members of the SCP-Wiki at the time of publication. Collaborative works must indicate which site users collaborated in the creation of the article in question.
 * Surviving articles that are improperly attributed will be given a grace period of 48 hours from notification, where the poster will be given the opportunity to provide correct attribution. After the expiration of that timer, articles that have not been corrected will be subject to summary deletion, regardless of vote count.
 * Failure to abide by this policy will result in disciplinary action, according to the usual escalation procedures.
@@ -64,9 +64,8 @@ If you feel a user has violated any of the rules on this page, please contact a 
 * Vandalism: Making malicious edits to pages without proper authorization will result in a ban, the length of which will be decided by the Disciplinary team. Unauthorized edits without malicious intent will result in a revocation of membership, with ban implementation at the discretion of the 
 Disciplinary team.
 
-##The Disciplinary Process
+## The Disciplinary Process
 The normal steps of punishment are as follows:
-
 * Warning
 * Membership Revocation
 * Short Ban (usually week-long to month-long)
