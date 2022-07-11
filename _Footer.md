@@ -1,0 +1,1 @@
+**A backup of the entire wiki will also be saved on the repo. This will only include: GOI, tales, SCP's, series archive and other information (including from external and sister sites)**
