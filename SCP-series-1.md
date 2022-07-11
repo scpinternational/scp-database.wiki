@@ -1,7 +1,7 @@
 # Content Archives
-[Foundation Introduction Hub](https://scp-wiki.wikidot.com/foundation-introduction-hub) - For information regarding Mobile Task Forces, Departments, and more.
-[Audio Adaptations](https://scp-wiki.wikidot.com/audio-adaptations) - Links to audio read-outs of various articles on the site.
-[SCP Series 1 - Tales Edition](https://scp-wiki.wikidot.com/scp-series-1-tales-edition) - Tales associated with SCPs of this Series.
+* [Foundation Introduction Hub](https://scp-wiki.wikidot.com/foundation-introduction-hub) - For information regarding Mobile Task Forces, Departments, and more.
+* [Audio Adaptations](https://scp-wiki.wikidot.com/audio-adaptations) - Links to audio read-outs of various articles on the site.
+* [SCP Series 1 - Tales Edition](https://scp-wiki.wikidot.com/scp-series-1-tales-edition) - Tales associated with SCPs of this Series.
 
 # 001 to 099
 * [SCP-001](https://scp-wiki.wikidot.com/scp-001) - Awaiting De-classification [Blocked]
