@@ -4,6 +4,8 @@ This project is for the saving of the SCP wiki using the "wiki" feature of GitHu
 
 # SIDE-MENU INDEX
 * Forum Archiving
+
+## SCP by Series
 * Series 1
 * Series 2
 * Series 3
@@ -15,12 +17,14 @@ This project is for the saving of the SCP wiki using the "wiki" feature of GitHu
 * Series Explained
 * Series Joke
 
+## Stories
 * Tales Hub
 * Group of Interest
 * GOI Formats
 * Canon Hub
 * Series Archive
 
+## Discovery
 * User Curated List
 * Curated Tales Series
 * Artwork Hub
