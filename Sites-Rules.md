@@ -115,4 +115,7 @@ An appeal is defined as a request to commute and/or reverse a disciplinary decis
 * Consider your words before you say them. Do they adequately respond to the reason for the initial ban? Stay on-topic.
 * Once a decision on appeal is made, it is done. Continuing to hassle additional staffers is generally frowned upon. We will know if you go to multiple staff to ask.
 * Take the time to read through the 05 thread(s) that led up to the ban. If you don’t understand what something means, ask for clarification. We don’t want to hide information, we want everything to be as clear as possible.
-* All rules are subject to interpretation by staff. Everything on this page is subject to change after review by Staff.
+
+***
+
+## **All rules are subject to interpretation by staff. Everything on this page is subject to change after review by Staff.**
