@@ -2,7 +2,7 @@
 * Forum Archiving
 
 ## SCP by Series
-* Series 1
+* [Series 1](https://github.com/scpinternational/scp-database/wiki/SCP-series-1)
 * Series 2
 * Series 3
 * Series 4
